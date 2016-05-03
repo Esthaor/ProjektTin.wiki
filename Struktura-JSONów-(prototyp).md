@@ -1,4 +1,3 @@
-## Struktura JSONów (prototyp)
 ### JSON od serwera do agenta  
 Pomiar - rozpoczęcie, zakończenie, zmiana warunków
 ```c++
