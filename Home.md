@@ -1,1 +1,0 @@
-# SIDnet wiki - strona główna
